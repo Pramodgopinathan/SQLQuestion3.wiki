@@ -1,0 +1,39 @@
+## Creating and Insert the Recipes Database in SQL
+
+``` SQL
+CREATE TABLE recipes (
+  recipe_id INT NOT NULL,
+  recipe_name VARCHAR(30) NOT NULL,
+  PRIMARY KEY (recipe_id),
+  UNIQUE (recipe_name)
+);
+
+INSERT INTO recipes 
+    (recipe_id, recipe_name) 
+VALUES 
+    (1,"Tacos"),
+    (2,"Tomato Soup"),
+    (3,"Grilled Cheese");
+```
+
+## Create the Ingredients table:
+
+``` SQL
+CREATE TABLE ingredients (
+  ingredient_id INT NOT NULL, 
+  ingredient_name VARCHAR(30) NOT NULL,
+  ingredient_price INT NOT NULL,
+  PRIMARY KEY (ingredient_id),  
+  UNIQUE (ingredient_name)
+);
+INSERT INTO ingredients
+    (ingredient_id, ingredient_name, ingredient_price)
+VALUES 
+    (1, "Beef", 5),
+    (2, "Lettuce", 1),
+    (3, "Tomatoes", 2),
+    (4, "Taco Shell", 2),
+    (5, "Cheese", 3),
+    (6, "Milk", 1),
+    (7, "Bread", 2);
+```

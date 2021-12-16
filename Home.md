@@ -61,3 +61,18 @@ VALUES
     (3,5,1),
     (3,7,2);
 ```
+
+``` SQL
+SELECT * FROM ingredients
+    WHERE ingredient_price > 2
+    GROUP BY ingredient_name
+    HAVING ingredient_name = 'Beef'
+    order by (ingredient_id) ASC
+```
+
+The SQL ORDER BY clause is used to sort the data in ascending or descending order, based on one or more columns. Some databases sort the query results in an ascending order by default. <br />
+
+The SQL GROUP BY clause is used in collaboration with the SELECT statement to arrange identical data into groups. This GROUP BY clause follows the WHERE clause in a SELECT statement and precedes the ORDER BY clause. < br />
+
+
+
